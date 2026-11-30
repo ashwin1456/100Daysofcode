@@ -33,7 +33,7 @@ int main ()
          scanf("%d",&arr[i]);
     }
  for(i=0;i<=3;i++){
-    printf("%d ",arr[i]);  /// NOT DONE YET
+    printf("%d ",arr[i]);  
  }
  printf("\n");
 
